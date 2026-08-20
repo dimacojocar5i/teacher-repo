@@ -17,6 +17,7 @@ public class TeacherController {
 
     @Value("${teacher.department}")
     private String teacherDepartment;
+
 //
 //    public void printInfo() {
 //        System.out.println("Teacher Name: " + teacherName);
